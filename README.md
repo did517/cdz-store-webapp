@@ -1,3 +1,4 @@
+<img width="1920" height="1020" alt="Screenshot 2026-05-21 145005" src="https://github.com/user-attachments/assets/85dbc312-aeb7-4012-9b23-0934b10a0d03" />
 # cdz-store-webapp
 
 
